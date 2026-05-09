@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>SOW POW Quiz - Find Your Growth Stage</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+
+<!-- PERSISTENT BRANDING BAR -->
+<div class="branding-bar">
+  ONE SMALL SEED · @1SMALLSEED · #SOWPOW
+</div>
+
+<div class="container">
+
+  <!-- INTRO STAGE -->
+  <div id="s-intro" class="card anim">
+    <h1 class="intro-title">Find Your SOW POW Stage</h1>
+    <p class="intro-subtitle">Discover your business growth stage in 60 seconds</p>
+    <button class="btn-green" onclick="startQuiz()">
+      Find My Stage →
+    </button>
+  </div>
+
+  <!-- QUESTION STAGE -->
+  <div id="s-question" style="display:none">
+    <div class="card" id="q-card">
+      <div class="progress-bar">
+        <div class="progress-fill" id="progress-fill"></div>
+      </div>
+      <p class="q-number" id="q-number">Question 1 of 5</p>
+      <p class="q-text" id="q-text"></p>
+      <div class="opts" id="opts"></div>
+      <button class="btn-next" id="btn-next" onclick="nextQ()" style="display:none">
+        Next →
+      </button>
+    </div>
+  </div>
+
+  <!-- RESULTS STAGE -->
+  <div id="s-results" style="display:none">
+    <div class="card anim" id="res-card">
+      <!-- Results content will be inserted here by JavaScript -->
+    </div>
+  </div>
+
+</div>
+
+<script src="supabase.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
